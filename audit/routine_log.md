@@ -2,6 +2,10 @@
 
 Mỗi lần chạy có thay đổi thêm một mục (mới nhất ở trên). Quy trình: `.claude/routines/daily-update.md`.
 
+## 2026-11-30 — lượt chạy routine (gộp 21–30/11)
+- Không có tài liệu mới được thêm. Đã xét và loại: Thông tư 34/2026/TT-BYT (chương trình MTQG), Thông tư 49/2026/TT-BYT (giám định khuyết tật).
+- Vẫn xếp hàng (chưa có PDF chính thống): QĐ 3510/2025, QĐ 1505, 2056 (Ebola); QĐ QTKT 1008, 1035, 1586, 374, 375, 1270, 1921. Không có cập nhật quốc tế mới.
+
 ## 2026-11-20 — lượt chạy routine (gộp 19–20/11)
 - Không có tài liệu mới được thêm. Đã xét và loại: Thông tư 25/2026/TT-BYT (sửa đổi các thông tư quản lý).
 - Vẫn xếp hàng (chưa có PDF chính thống): QĐ 3510/2025 (thần kinh đái tháo đường), QĐ 1505, 2056 (Ebola); QĐ QTKT 1008, 1035, 1586, 374, 375, 1270, 1921. Không có cập nhật quốc tế mới.
