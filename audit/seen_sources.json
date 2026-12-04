@@ -4,7 +4,7 @@
     "key": "<documentNumber>|<năm ban hành>",
     "attempts": "số lần thử (blocked: tối đa 3)"
   },
-  "updatedAt": "2026-11-30",
+  "updatedAt": "2026-12-04",
   "items": [
     {
       "key": "51/2017/TT-BYT|2017",
@@ -805,6 +805,114 @@
       "reason": "thủ tục giám định y khoa (hành chính) — không phải tài liệu chuyên môn chẩn đoán – điều trị",
       "firstSeen": "2026-11-30",
       "lastChecked": "2026-11-30"
+    },
+    {
+      "key": "3757/QĐ-BYT|2026",
+      "documentNumber": "3757/QĐ-BYT",
+      "title": "Quyết định số 3757/QĐ-BYT ngày 01/12/2026 công bố Tiêu chuẩn cơ sở TCCS 01:2026/BYT: Tiêu chuẩn chất lượng nâng cao đối với bệnh viện",
+      "status": "rejected",
+      "reason": "tiêu chuẩn chất lượng bệnh viện (quản lý), không phải tài liệu chuyên môn chẩn đoán – điều trị",
+      "firstSeen": "2026-12-04",
+      "lastChecked": "2026-12-04"
+    },
+    {
+      "key": "48/2026/TT-BYT|2026",
+      "documentNumber": "48/2026/TT-BYT",
+      "title": "Thông tư số 48/2026/TT-BYT ngày 25/11/2026 bãi bỏ một số văn bản quy phạm pháp luật trong lĩnh vực y tế",
+      "status": "rejected",
+      "reason": "bãi bỏ văn bản (hành chính); hiệu lực 15/01/2027; không văn bản nào bị bãi bỏ nằm trong kho",
+      "firstSeen": "2026-12-04",
+      "lastChecked": "2026-12-04"
+    },
+    {
+      "key": "51/2026/TT-BYT|2026",
+      "documentNumber": "51/2026/TT-BYT",
+      "title": "Thông tư số 51/2026/TT-BYT ngày 29/11/2026 quy định tiêu chuẩn và nhiệm vụ cộng tác viên công tác xã hội",
+      "status": "rejected",
+      "reason": "công tác xã hội (nhân sự/hành chính)",
+      "firstSeen": "2026-12-04",
+      "lastChecked": "2026-12-04"
+    },
+    {
+      "key": "52/2026/TT-BYT|2026",
+      "documentNumber": "52/2026/TT-BYT",
+      "title": "Thông tư số 52/2026/TT-BYT ngày 29/11/2026 hướng dẫn Nghị định 162/2025/NĐ-CP thi hành Luật Phòng, chống mua bán người",
+      "status": "rejected",
+      "reason": "phòng, chống mua bán người (hành chính)",
+      "firstSeen": "2026-12-04",
+      "lastChecked": "2026-12-04"
+    },
+    {
+      "key": "53/2026/TT-BYT|2026",
+      "documentNumber": "53/2026/TT-BYT",
+      "title": "Thông tư số 53/2026/TT-BYT ngày 29/11/2026 hướng dẫn thống kê thiệt hại về y tế do dịch bệnh trong phòng thủ dân sự",
+      "status": "rejected",
+      "reason": "thống kê (hành chính)",
+      "firstSeen": "2026-12-04",
+      "lastChecked": "2026-12-04"
+    },
+    {
+      "key": "54/2026/TT-BYT|2026",
+      "documentNumber": "54/2026/TT-BYT",
+      "title": "Thông tư số 54/2026/TT-BYT ngày 29/11/2026 sửa đổi Thông tư 02/2024/TT-BYT về cấp giấy chứng nhận lương y, bài thuốc gia truyền",
+      "status": "rejected",
+      "reason": "cấp giấy chứng nhận (thủ tục hành chính)",
+      "firstSeen": "2026-12-04",
+      "lastChecked": "2026-12-04"
+    },
+    {
+      "key": "55/2026/TT-BYT|2026",
+      "documentNumber": "55/2026/TT-BYT",
+      "title": "Thông tư số 55/2026/TT-BYT ngày 29/11/2026 sửa đổi một số thông tư lĩnh vực trẻ em (TT 09/2018/TT-BLĐTBXH, 28/2019/TT-BLĐTBXH…)",
+      "status": "rejected",
+      "reason": "bảo vệ trẻ em, trợ giúp xã hội (hành chính)",
+      "firstSeen": "2026-12-04",
+      "lastChecked": "2026-12-04"
+    },
+    {
+      "key": "56/2026/TT-BYT|2026",
+      "documentNumber": "56/2026/TT-BYT",
+      "title": "Thông tư số 56/2026/TT-BYT ngày 30/11/2026 ban hành danh mục thuốc có ít nhất 03 hãng trong nước sản xuất đạt EU-GMP",
+      "status": "rejected",
+      "reason": "danh mục đấu thầu thuốc (quản lý)",
+      "firstSeen": "2026-12-04",
+      "lastChecked": "2026-12-04"
+    },
+    {
+      "key": "57/2026/TT-BYT|2026",
+      "documentNumber": "57/2026/TT-BYT",
+      "title": "Thông tư số 57/2026/TT-BYT ngày 30/11/2026 hướng dẫn chính sách khuyến khích, hỗ trợ công tác dân số",
+      "status": "rejected",
+      "reason": "chính sách dân số (hành chính)",
+      "firstSeen": "2026-12-04",
+      "lastChecked": "2026-12-04"
+    },
+    {
+      "key": "58/2026/TT-BYT|2026",
+      "documentNumber": "58/2026/TT-BYT",
+      "title": "Thông tư số 58/2026/TT-BYT ngày 30/11/2026 hướng dẫn quản lý vệ sinh lao động và sức khỏe người lao động",
+      "status": "rejected",
+      "reason": "quản lý vệ sinh lao động (quản lý), không phải hướng dẫn chẩn đoán – điều trị",
+      "firstSeen": "2026-12-04",
+      "lastChecked": "2026-12-04"
+    },
+    {
+      "key": "59/2026/TT-BYT|2026",
+      "documentNumber": "59/2026/TT-BYT",
+      "title": "Thông tư số 59/2026/TT-BYT ngày 30/11/2026 quy định chế độ báo cáo về an toàn thực phẩm",
+      "status": "rejected",
+      "reason": "chế độ báo cáo (hành chính)",
+      "firstSeen": "2026-12-04",
+      "lastChecked": "2026-12-04"
+    },
+    {
+      "key": "60/2026/TT-BYT|2026",
+      "documentNumber": "60/2026/TT-BYT",
+      "title": "Thông tư số 60/2026/TT-BYT ngày 30/11/2026 ban hành danh mục và quản lý các chất ma túy, tiền chất dùng trong lĩnh vực thiết bị y tế",
+      "status": "rejected",
+      "reason": "quản lý nhà nước thiết bị y tế (quản lý)",
+      "firstSeen": "2026-12-04",
+      "lastChecked": "2026-12-04"
     }
   ]
 }

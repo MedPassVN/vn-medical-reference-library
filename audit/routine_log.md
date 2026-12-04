@@ -2,6 +2,11 @@
 
 Mỗi lần chạy có thay đổi thêm một mục (mới nhất ở trên). Quy trình: `.claude/routines/daily-update.md`.
 
+## 2026-12-04 — lượt chạy routine (gộp 03–04/12)
+- Không có tài liệu mới được thêm. Đã xét và loại (hành chính/quản lý): QĐ 3757/QĐ-BYT (TCCS 01:2026/BYT chất lượng bệnh viện); Thông tư 48, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60/2026/TT-BYT.
+- TT 48/2026 (hiệu lực 15/01/2027) bãi bỏ 6 quy trình YHCT của QĐ 26/2008/QĐ-BYT, TT 12/2012/TT-BYT (QTKT thụ tinh nhân tạo/IVF) và khoản 5 Điều 4 TT 28/2018/TT-BYT — không văn bản nào trong kho bị ảnh hưởng.
+- Vẫn xếp hàng (chưa có PDF chính thống): QĐ 3510/2025, QĐ 1505, 2056 (Ebola); QĐ QTKT 1008, 1035, 1586, 374, 375, 1270, 1921. Không có cập nhật quốc tế mới.
+
 ## 2026-11-30 — lượt chạy routine (gộp 21–30/11)
 - Không có tài liệu mới được thêm. Đã xét và loại: Thông tư 34/2026/TT-BYT (chương trình MTQG), Thông tư 49/2026/TT-BYT (giám định khuyết tật).
 - Vẫn xếp hàng (chưa có PDF chính thống): QĐ 3510/2025, QĐ 1505, 2056 (Ebola); QĐ QTKT 1008, 1035, 1586, 374, 375, 1270, 1921. Không có cập nhật quốc tế mới.
